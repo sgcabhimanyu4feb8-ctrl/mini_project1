@@ -1,0 +1,1 @@
+"""HeartShield API application."""

@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.next/
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+.tools/
+.venv/
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+*.py[cod]
+backend/artifacts/
+
+# Local environment files
+.env
+.env.*
+!.env.example
