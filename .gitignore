@@ -11,6 +11,8 @@ __pycache__/
 *.tsbuildinfo
 *.py[cod]
 backend/artifacts/
+.build/
+output/
 
 # Local environment files
 .env
