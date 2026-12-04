@@ -1,5 +1,7 @@
 # HeartShield
 
+**Live app:** [Open HeartShield](https://heartshield-one.vercel.app/)
+
 HeartShield is an academic demonstration of leakage-aware preprocessing, out-of-fold stacking, held-out evaluation, calibration, and batch inference for binary heart-disease datasets. It is not clinically validated and must not be used for diagnosis or medical decisions.
 
 ## Current implementation
